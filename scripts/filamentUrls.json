@@ -1,0 +1,15 @@
+{
+  "filamentUrls": {
+    "PLA Basic": "https://eu.store.bambulab.com/en/products/pla-basic-filament",
+    "PLA Matte": "https://eu.store.bambulab.com/en/products/pla-matte",
+    "PLA Silk": "https://eu.store.bambulab.com/en/products/pla-silk",
+    "PLA Silk+": "https://eu.store.bambulab.com/en/products/pla-silk-upgrade",
+    "PLA Silk Dual Color": "https://eu.store.bambulab.com/en/products/pla-silk-dual-color",
+    "PLA Tough+": "https://eu.store.bambulab.com/en/products/pla-tough-upgrade",
+    "PETG HF": "https://eu.store.bambulab.com/en/products/petg-hf",
+    "PETG Translucent": "https://eu.store.bambulab.com/en/products/petg-translucent",
+    "PETG-CF": "https://eu.store.bambulab.com/en/products/petg-cf",
+    "TPU 95A HF": "https://eu.store.bambulab.com/en/products/tpu-95a-hf",
+    "TPU 85A/90A": "https://eu.store.bambulab.com/en/products/tpu-85a-tpu-90a"
+  }
+}
